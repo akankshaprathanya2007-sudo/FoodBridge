@@ -1,1 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Waste Management System — Turn Surplus Food into Someone's Meal</title>
+
+  <!-- Google Fonts: Fraunces for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-logo">
+        <span class="logo-mark">FW</span>
+        FoodBridge
+      </a>
+
+      <nav class="navbar-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="pages/donor-register.html">Donate Food</a>
+        <a href="pages/available-food.html">Find Food</a>
+      </nav>
+
+      <div class="navbar-actions">
+        <a href="pages/login.html" class="btn btn-outline btn-sm">Login</a>
+        <a href="pages/role-selection.html" class="btn btn-primary btn-sm">Register</a>
+        <button class="navbar-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu panel -->
+    <div class="navbar-mobile-panel" id="navMobilePanel">
+      <a href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="pages/donor-register.html">Donate Food</a>
+      <a href="pages/available-food.html">Find Food</a>
+      <a href="pages/login.html">Login</a>
+      <a href="pages/role-selection.html" class="btn btn-primary btn-block">Register</a>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-copy">
+        <span class="hero-eyebrow"><span class="dot"></span> Live across 12 cities</span>
+        <h1>Turn Surplus Food into <em>Someone's Meal</em></h1>
+        <p class="hero-lead">
+          FoodBridge connects restaurants, hotels, college canteens and event
+          halls with local NGOs, so good food that would otherwise be thrown
+          away reaches people who need it — often within the same hour.
+        </p>
+
+        <div class="hero-actions">
+          <a href="pages/donor-register.html" class="btn btn-accent">Donate Food</a>
+          <a href="pages/available-food.html" class="btn btn-outline">Find Food</a>
+        </div>
+
+        <div class="hero-trust">
+          <span><strong>500+</strong> donors</span>
+          <span><strong>180</strong> NGO partners</span>
+          <span><strong>24/7</strong> pickup coordination</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="float-card card-main">
+          <div class="img-block">🍛</div>
+          <div class="img-body">
+            <h4>40 meals of vegetable rice</h4>
+            <span>Green Leaf Canteen · Ready for pickup</span>
+          </div>
+        </div>
+        <div class="float-card card-stat">
+          <div class="stat-icon">✓</div>
+          <div>
+            <strong>Picked up</strong>
+            <span>Hope Trust NGO · 12 min ago</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS STRIP ============ -->
+  <section class="stats-strip">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <span class="stat-number" data-count="8420">0</span>
+        <span class="stat-label">Total Food Donations</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="152300">0</span>
+        <span class="stat-label">Meals Served</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="41500">0</span>
+        <span class="stat-label">Kg Food Rescued</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="180">0</span>
+        <span class="stat-label">NGOs Connected</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <h2>How it works</h2>
+        <p>From a full kitchen to a full plate in five simple steps.</p>
+      </div>
+
+      <div class="steps-row">
+        <div class="step-item" data-step="1">
+          <h3>Register</h3>
+          <p>Sign up as a donor or an NGO in under two minutes.</p>
+        </div>
+        <div class="step-item" data-step="2">
+          <h3>Donate Food</h3>
+          <p>List surplus food with quantity, expiry and pickup details.</p>
+        </div>
+        <div class="step-item" data-step="3">
+          <h3>NGO Requests</h3>
+          <p>Nearby NGOs browse listings and request what they can collect.</p>
+        </div>
+        <div class="step-item" data-step="4">
+          <h3>Pickup</h3>
+          <p>The donor confirms, and a volunteer collects the food on time.</p>
+        </div>
+        <div class="step-item" data-step="5">
+          <h3>Delivery</h3>
+          <p>Food reaches people in need while it's still fresh and safe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="mini-stat">
+          <strong>32%</strong>
+          <span>less food sent to landfill by partner donors</span>
+        </div>
+        <div class="mini-stat">
+          <strong>&lt; 2 hrs</strong>
+          <span>average time from listing to pickup</span>
+        </div>
+        <div class="mini-stat">
+          <strong>3,100+</strong>
+          <span>families supported this year</span>
+        </div>
+        <div class="mini-stat">
+          <strong>100%</strong>
+          <span>donations tracked from kitchen to delivery</span>
+        </div>
+      </div>
+
+      <div class="about-copy">
+        <h2>Every meal thrown away is a meal someone else needed</h2>
+        <p>
+          Restaurants, canteens and event halls often end a day with food
+          that is still perfectly safe to eat but has nowhere to go.
+          FoodBridge gives that food a second destination — a verified NGO
+          that can collect it quickly and distribute it responsibly.
+        </p>
+        <ul class="about-list">
+          <li><span class="check">✓</span> Donors list surplus food in minutes, with clear expiry and safety details.</li>
+          <li><span class="check">✓</span> NGOs see only fresh, currently available listings near them.</li>
+          <li><span class="check">✓</span> Every pickup is tracked, so nothing is promised and never collected.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section class="section">
+    <div class="cta-band">
+      <div>
+        <h2>Ready to stop good food from going to waste?</h2>
+        <p>It takes less than five minutes to list your first donation.</p>
+      </div>
+      <div class="cta-band-actions">
+        <a href="pages/donor-register.html" class="btn btn-accent">Donate Food</a>
+        <a href="pages/ngo-register.html" class="btn btn-outline" style="border-color:#3d4a3f;color:#fff;">Register as NGO</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="navbar-logo" style="color:#fff;">
+            <span class="logo-mark">FW</span>
+            FoodBridge
+          </a>
+          <p>
+            A platform connecting food donors with NGOs to rescue surplus
+            food and deliver it to people who need it.
+          </p>
+          <div class="social-row">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter / X">x</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="#about">About</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="pages/available-food.html">Find Food</a>
+          <a href="pages/donor-register.html">Donate Food</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <span>support@foodbridge.org</span>
+          <span>+91 98765 43210</span>
+          <span>Madurai, Tamil Nadu, India</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 FoodBridge. Built as a college project.</span>
+        <span>Frontend prototype — backend coming soon.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
 
